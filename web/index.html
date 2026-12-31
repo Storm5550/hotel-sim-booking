@@ -73,7 +73,7 @@
 
 <script>
       const SUPABASE_URL = "https://dmlfrqgcdsbxhmjqtqrw.supabase.co";
-      const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_YOUR_KEY_HERE";
+      const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_rqMCFQMzi4cqP4sUrsF3OA_z8Al3KHe";
 
       function createRoomCard(room) {
         const card = document.createElement("article");
@@ -108,10 +108,10 @@
         const roomsEl = document.getElementById("rooms");
 
         const missingUrl =
-          !SUPABASE_URL.trim() || SUPABASE_URL.includes("YOUR-PROJECT-REF");
+          !SUPABASE_URL.trim() || SUPABASE_URL.includes("https://dmlfrqgcdsbxhmjqtqrw.supabase.co");
         const missingKey =
           !SUPABASE_PUBLISHABLE_KEY.trim() ||
-          SUPABASE_PUBLISHABLE_KEY.includes("YOUR_KEY_HERE");
+          SUPABASE_PUBLISHABLE_KEY.includes("sb_publishable_rqMCFQMzi4cqP4sUrsF3OA_z8Al3KHe");
 
         if (missingUrl || missingKey) {
           statusEl.textContent =
