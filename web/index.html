@@ -71,7 +71,7 @@
       <section id="rooms" class="grid" aria-live="polite"></section>
     </main>
 
-<script>
+    <script>
       const SUPABASE_URL = "https://dmlfrqgcdsbxhmjqtqrw.supabase.co";
       const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_rqMCFQMzi4cqP4sUrsF3OA_z8Al3KHe";
 
@@ -108,10 +108,10 @@
         const roomsEl = document.getElementById("rooms");
 
         const missingUrl =
-          !SUPABASE_URL.trim() || SUPABASE_URL.includes("https://dmlfrqgcdsbxhmjqtqrw.supabase.co");
+          !SUPABASE_URL.trim() || SUPABASE_URL.includes("YOUR-PROJECT-REF");
         const missingKey =
           !SUPABASE_PUBLISHABLE_KEY.trim() ||
-          SUPABASE_PUBLISHABLE_KEY.includes("sb_publishable_rqMCFQMzi4cqP4sUrsF3OA_z8Al3KHe");
+          SUPABASE_PUBLISHABLE_KEY.includes("YOUR_KEY_HERE");
 
         if (missingUrl || missingKey) {
           statusEl.textContent =
