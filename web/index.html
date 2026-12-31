@@ -71,9 +71,9 @@
       <section id="rooms" class="grid" aria-live="polite"></section>
     </main>
 
-    <script>
+<script>
       const SUPABASE_URL = "https://dmlfrqgcdsbxhmjqtqrw.supabase.co";
-      const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_rqMCFQMzi4cqP4sUrsF3OA_z8Al3KHe";
+      const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_YOUR_KEY_HERE";
 
       function createRoomCard(room) {
         const card = document.createElement("article");
@@ -107,10 +107,13 @@
         const statusEl = document.getElementById("status");
         const roomsEl = document.getElementById("rooms");
 
-        if (
-          SUPABASE_URL.includes("https://dmlfrqgcdsbxhmjqtqrw.supabase.co") ||
-          SUPABASE_PUBLISHABLE_KEY.includes("sb_publishable_rqMCFQMzi4cqP4sUrsF3OA_z8Al3KHe")
-        ) {
+        const missingUrl =
+          !SUPABASE_URL.trim() || SUPABASE_URL.includes("YOUR-PROJECT-REF");
+        const missingKey =
+          !SUPABASE_PUBLISHABLE_KEY.trim() ||
+          SUPABASE_PUBLISHABLE_KEY.includes("YOUR_KEY_HERE");
+
+        if (missingUrl || missingKey) {
           statusEl.textContent =
             "Set SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY in web/index.html first.";
           return;
